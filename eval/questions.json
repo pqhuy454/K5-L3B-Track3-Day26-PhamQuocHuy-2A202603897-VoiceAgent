@@ -1,12 +1,19 @@
 [
-  {"question": "voice agent là cái gì vậy", "expect": "Voice agent là gì?"},
-  {"question": "pipeline cascade hoạt động ra sao", "expect": "Pipeline cascade STT LLM TTS hoạt động như thế nào?"},
-  {"question": "STT là gì", "expect": "Speech-to-Text STT là gì?"},
-  {"question": "tổng hợp giọng nói text to speech", "expect": "Text-to-Speech TTS là gì?"},
-  {"question": "VAD dùng để làm gì", "expect": "VAD phát hiện giọng nói là gì?"},
-  {"question": "do tre cua voice agent", "expect": "Độ trễ latency trong voice agent là gì?"},
-  {"question": "cách giảm độ trễ cho bot", "expect": "Làm sao để giảm độ trễ?"},
-  {"question": "ngắt lời bot khi nó đang nói", "expect": "Barge-in hay ngắt lời là gì?"},
+  {"question": "giấy xác nhận sinh viên để làm gì vậy", "expect": "Giấy xác nhận sinh viên là gì và dùng để làm gì?"},
+  {"question": "muốn lấy giấy xác nhận thì thao tác trên cổng thế nào", "expect": "Làm sao để xin giấy xác nhận sinh viên?"},
+  {"question": "nop don xac nhan bao nhieu ngay thi co", "expect": "Nộp đơn xin giấy xác nhận sinh viên mất bao lâu, bao nhiêu ngày thì có?"},
+  {"question": "lấy bản giấy xác nhận có tốn tiền không", "expect": "Giấy xác nhận sinh viên có mất phí, tốn tiền không?"},
+  {"question": "tôi đến đâu để lấy giấy xác nhận bản cứng", "expect": "Nhận giấy xác nhận bản giấy ở đâu?"},
+  {"question": "ai được vào ở ký túc xá", "expect": "Ai được vào ở ký túc xá, đăng ký ký túc xá cần điều kiện gì?"},
+  {"question": "khi nào mở đăng ký nội trú", "expect": "Khi nào mở đăng ký ký túc xá nội trú, thời gian đăng ký vào lúc nào?"},
+  {"question": "tiền phòng ký túc xá mỗi tháng bao nhiêu", "expect": "Phí ký túc xá, tiền phòng mỗi tháng là bao nhiêu?"},
+  {"question": "vào ký túc xá cần chuẩn bị giấy tờ gì", "expect": "Cần nộp hồ sơ gì để vào ký túc xá?"},
+  {"question": "ky tuc xa may gio dong cong", "expect": "Quy định giờ giấc ở ký túc xá thế nào?"},
+  {"question": "trường mình có những suất học bổng nào", "expect": "Có những loại học bổng nào?"},
+  {"question": "điểm bao nhiêu thì được học bổng khuyến khích", "expect": "Điều kiện nhận học bổng khuyến khích học tập là gì, cần bao nhiêu điểm?"},
+  {"question": "hồ sơ xin học bổng nộp lúc nào", "expect": "Nộp hồ sơ xin học bổng như thế nào và hạn nộp khi nào?"},
   {"question": "giá vàng hôm nay bao nhiêu", "expect": null},
-  {"question": "thời tiết Hà Nội ngày mai", "expect": null}
+  {"question": "thời tiết Hà Nội ngày mai thế nào", "expect": null},
+  {"question": "học phí ngành công nghệ thông tin là bao nhiêu", "expect": null},
+  {"question": "cách nấu phở bò ngon", "expect": null}
 ]

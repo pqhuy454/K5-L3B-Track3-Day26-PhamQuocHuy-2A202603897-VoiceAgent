@@ -1,34 +1,52 @@
-# Knowledge base mẫu — Voice Agent cơ bản
+# Knowledge base — Thủ tục sinh viên Trường Đại học VinUni (dữ liệu giả lập)
 
 Mỗi mục bắt đầu bằng "## Câu hỏi". Phần bên dưới là câu trả lời mà agent được phép dùng.
-Học viên thay file này bằng tài liệu của domain mình chọn (tối thiểu 15 mục).
+Toàn bộ nội dung là dữ liệu giả lập phục vụ bài lab, không phải quy định của trường thật.
 
-## Voice agent là gì?
-Voice agent là hệ thống trò chuyện bằng giọng nói: nghe người dùng nói, hiểu ý định, có thể gọi công cụ để lấy thông tin, rồi trả lời lại bằng giọng nói theo thời gian thực.
+## Giấy xác nhận sinh viên là gì và dùng để làm gì?
+Giấy xác nhận sinh viên chứng minh bạn đang học tại Trường Đại học VinUni. Bạn dùng nó để làm thẻ ngân hàng, xin visa, xin tạm hoãn nghĩa vụ hoặc nộp cho đơn vị thực tập.
 
-## Pipeline cascade STT LLM TTS hoạt động như thế nào?
-Pipeline cascade gồm ba bước nối tiếp. Speech-to-Text chuyển giọng nói thành văn bản, mô hình ngôn ngữ LLM đọc văn bản và tạo câu trả lời, sau đó Text-to-Speech đọc câu trả lời thành giọng nói. Ưu điểm là dễ thay từng thành phần và dễ debug.
+## Làm sao để xin giấy xác nhận sinh viên?
+Bạn đăng nhập cổng sinh viên, chọn mục Dịch vụ một cửa, rồi chọn Giấy xác nhận sinh viên. Điền mục đích sử dụng và số bản cần lấy, sau đó bấm gửi yêu cầu.
 
-## Speech-to-Text STT là gì?
-Speech-to-Text, hay nhận dạng giọng nói, là mô hình chuyển âm thanh thành văn bản. Ví dụ Whisper, GPT-4o Transcribe hoặc Deepgram Nova. Chất lượng STT ảnh hưởng trực tiếp tới việc agent hiểu đúng câu hỏi.
+## Nộp đơn xin giấy xác nhận sinh viên mất bao lâu, bao nhiêu ngày thì có?
+Phòng Công tác sinh viên xử lý trong 2 ngày làm việc. Khi xong, bạn nhận thông báo qua email sinh viên.
 
-## Text-to-Speech TTS là gì?
-Text-to-Speech là mô hình tổng hợp giọng nói từ văn bản. Có thể chỉnh giọng đọc, tốc độ và phong cách. TTS dạng streaming giúp phát âm thanh ngay khi có câu đầu tiên, giảm thời gian chờ.
+## Giấy xác nhận sinh viên có mất phí, tốn tiền không?
+Bản điện tử miễn phí. Bản giấy có đóng dấu thu 20 nghìn đồng mỗi bản, đóng khi nhận tại văn phòng.
 
-## VAD phát hiện giọng nói là gì?
-VAD, viết tắt của Voice Activity Detection, xác định lúc nào người dùng đang nói và lúc nào im lặng. Dự án này dùng Silero VAD. Tham số stop secs quyết định im lặng bao lâu thì coi là người dùng đã nói xong.
+## Nhận giấy xác nhận bản giấy ở đâu?
+Bạn nhận tại Phòng Công tác sinh viên, tầng 1 toà nhà A, giờ làm việc từ 8 giờ sáng đến 5 giờ chiều các ngày thứ Hai đến thứ Sáu. Nhớ mang theo thẻ sinh viên.
 
-## Độ trễ latency trong voice agent là gì?
-Độ trễ là khoảng thời gian từ lúc người dùng ngừng nói đến lúc nghe được âm thanh đầu tiên của bot. Hội thoại tự nhiên cần độ trễ dưới khoảng một giây. Độ trễ gồm thời gian chờ VAD, STT, thời gian ra token đầu tiên của LLM và thời gian ra âm thanh đầu tiên của TTS.
+## Ai được vào ở ký túc xá, đăng ký ký túc xá cần điều kiện gì?
+Bạn phải là sinh viên đang học tại trường, không bị kỷ luật trong học kỳ gần nhất. Sinh viên năm nhất và sinh viên ở xa được ưu tiên xét trước.
 
-## Làm sao để giảm độ trễ?
-Có thể giảm stop secs của VAD, chọn model LLM nhỏ và nhanh, giới hạn số token trả lời, dùng TTS streaming và đặt server gần người dùng. Đổi lại, stop secs quá nhỏ sẽ dễ cắt ngang khi người dùng ngập ngừng.
+## Khi nào mở đăng ký ký túc xá nội trú, thời gian đăng ký vào lúc nào?
+Cổng đăng ký mở hai lần mỗi năm: từ ngày 1 đến ngày 15 tháng 7 cho học kỳ mùa thu, và từ ngày 1 đến ngày 15 tháng 12 cho học kỳ mùa xuân.
 
-## Barge-in hay ngắt lời là gì?
-Barge-in là khả năng người dùng nói chen ngang khi bot đang nói. Khi phát hiện người dùng nói, bot dừng phát âm thanh và lắng nghe câu mới. Trong dự án này bật tắt bằng biến ALLOW INTERRUPTIONS.
+## Phí ký túc xá, tiền phòng mỗi tháng là bao nhiêu?
+Phòng bốn người giá 1 triệu đồng mỗi tháng. Phòng hai người giá 1 triệu 800 nghìn đồng mỗi tháng. Phí đóng theo học kỳ, một lần.
 
-## Function calling giúp gì cho voice agent?
-Function calling cho phép LLM gọi công cụ như tra cứu tài liệu, kiểm tra đơn hàng hay đặt lịch. Nhờ vậy câu trả lời dựa trên dữ liệu thật thay vì mô hình tự đoán, giảm hiện tượng bịa thông tin.
+## Cần nộp hồ sơ gì để vào ký túc xá?
+Bạn cần đơn đăng ký điền trên cổng sinh viên, ảnh thẻ chân dung và bản sao căn cước công dân. Sinh viên thuộc diện ưu tiên nộp thêm giấy tờ chứng minh.
 
-## Pipecat là gì?
-Pipecat là framework mã nguồn mở bằng Python để xây dựng voice agent thời gian thực. Pipecat ghép các thành phần như transport, STT, LLM, TTS thành một pipeline và hỗ trợ nhiều nhà cung cấp dịch vụ khác nhau.
+## Muốn đổi phòng hoặc trả phòng ký túc xá thì làm thế nào?
+Bạn gửi đơn đổi phòng hoặc trả phòng cho ban quản lý ký túc xá trước ít nhất 7 ngày. Khi trả phòng, bạn bàn giao phòng và nhận lại tiền đặt cọc.
+
+## Quy định giờ giấc ở ký túc xá thế nào?
+Cổng ký túc xá đóng lúc 11 giờ đêm và mở lại lúc 5 rưỡi sáng. Về muộn hơn giờ đó, bạn phải đăng ký trước với ban quản lý.
+
+## Có những loại học bổng nào?
+Trường có ba loại học bổng. Học bổng khuyến khích học tập dành cho sinh viên có điểm cao. Học bổng hỗ trợ dành cho sinh viên có hoàn cảnh khó khăn. Học bổng tài năng dành cho sinh viên có thành tích nghiên cứu hoặc thể thao.
+
+## Điều kiện nhận học bổng khuyến khích học tập là gì, cần bao nhiêu điểm?
+Điểm trung bình học kỳ từ 3,2 trên thang 4 trở lên, điểm rèn luyện loại tốt và không có môn nào dưới điểm C. Bạn phải đăng ký đủ ít nhất 15 tín chỉ trong học kỳ.
+
+## Học bổng khuyến khích học tập có giá trị bao nhiêu?
+Mức giảm 30 phần trăm học phí cho điểm từ 3,2 đến dưới 3,6, và giảm 50 phần trăm học phí cho điểm từ 3,6 trở lên.
+
+## Nộp hồ sơ xin học bổng như thế nào và hạn nộp khi nào?
+Bạn nộp hồ sơ trực tuyến trên cổng sinh viên trong 2 tuần đầu của học kỳ kế tiếp. Hồ sơ gồm đơn đăng ký và bảng điểm. Sinh viên diện hỗ trợ nộp thêm giấy xác nhận hoàn cảnh từ địa phương.
+
+## Khi nào có kết quả xét học bổng?
+Hội đồng công bố kết quả trong vòng 4 tuần sau hạn nộp hồ sơ, qua email sinh viên và trên cổng sinh viên.
